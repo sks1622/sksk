@@ -16,8 +16,8 @@ clip() { ls "$SRC"/*"$1".mp4 | head -1; }
 # No zoom jumps and no dissolves. One slow push-in runs through the whole video without
 # resetting at cuts, so the frame keeps a gentle movement.
 SHOTS=(
-  "1000022893 0.40 4.87"   # boot waiting, brush comes in, brushing; title
-  "1000022895 1.75 3.06"   # brushing (stops before the brush slips at 3.2-4.6)
+  "1000022893 0.40 2.72"   # boot waiting, brush comes in; title (brush slips from 3.1)
+  "1000022895 0.57 2.55"   # brushing (brush turns over from 2.7)
   "1000022896 2.08 3.90"   # last strokes, leg leaves, boot ready
   "1000022897 0.30 4.85"   # foot in, cuff drops, standing
   "1000022891 0.00 4.20"   # walk off, out the door
